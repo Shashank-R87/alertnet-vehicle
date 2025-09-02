@@ -81,7 +81,7 @@ const SendAlertComponent = ({
       });
 
       setSending(false);
-    } catch (error) {
+    } catch (error: any) {
       Toast.show({
         type: "error",
         text1: error.message,
