@@ -3,6 +3,13 @@
 # dependencies
 node_modules/
 
+# env files
+.env
+
+credentials/
+credentials.json
+*.apk
+
 # Expo
 .expo/
 dist/
